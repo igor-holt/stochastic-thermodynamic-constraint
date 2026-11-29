@@ -1,0 +1,31 @@
+{
+  "id": "stochastic-under-thermodynamic-constraint",
+  "generated": "2026-11-29",
+  "kind": "reassessment",
+  "status": "correction-not-measurement",
+  "source_posts": [
+    "https://x.com/holt_igor/status/2091790735469158545",
+    "https://x.com/holt_igor/status/2091792261709259034"
+  ],
+  "share_unread": "https://x.com/i/grok/share/6efa783bad9f431a9d7e03e8c9bc16ad",
+  "bound": "https://github.com/igor-holt/landauer-semantic-floor",
+  "crosswalk": "cudaqxenonhub",
+  "path": "reassess/stochastic-under-thermodynamic-constraint.md",
+  "google_doc": "https://docs.google.com/document/d/1v8m-sajUxDEoEFIVwEbqEPwXGTDV_NGJbosGUnxVum8/edit",
+  "drive_metadata": "https://drive.google.com/file/d/1BNkI72G9Nd02Bl4ECR2cY9xhs8pB1Xii/view",
+  "github": "https://github.com/igor-holt/stochastic-thermodynamic-constraint",
+  "screenshot": {
+    "panel": "Convex Runs",
+    "succeeded": 45,
+    "failed": 5,
+    "visible_rows": 11,
+    "visible_span": "2026-08-13/2026-08-23",
+    "visible_clock": "06:50",
+    "failures_visible": false
+  },
+  "withdrawn": [
+    "one-word label 'deterministic' on the Convex panel",
+    "unconstrained stochastic as a scrambled red/green run list",
+    "Landauer-tagged rows painted onto the same run list"
+  ]
+}
